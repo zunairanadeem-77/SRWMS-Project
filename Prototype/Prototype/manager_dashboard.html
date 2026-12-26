@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manager Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="protect(['Manager'])">
+    <div class="container">
+        <h1>Manager Dashboard</h1>
+        <p>Manage service requests, technicians and work orders.</p>
+
+        <button onclick="logout()">Logout</button>
+
+        <div class="card">
+            <h3>Technician Management</h3>
+            <a href="technician_management.html">Manage Technicians</a>
+        </div>
+
+        <div class="card">
+            <h3>Work Order Management</h3>
+            <a href="work_order.html">Create and Assign Work Orders</a>
+        </div>
+
+        <div class="card">
+            <h3>Reports and Feedback</h3>
+            <a href="feedback_reporting.html">View Reports</a>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
